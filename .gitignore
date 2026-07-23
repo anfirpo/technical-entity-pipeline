@@ -1,0 +1,19 @@
+# Secretos: nunca subir el .env con las API keys reales
+.env
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# uv
+.python-version
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
